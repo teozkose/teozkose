@@ -4,7 +4,7 @@
 - **[Customer Churn, Survival and Lifetime Value](https://github.com/teozkose/churn-survival-clv)**: Models when telecom customers leave with survival analysis, turns it into expected lifetime value per customer, and ranks who is worth a retention offer under a fixed budget.
 - **[Credit Card Default Risk Scorecard](https://github.com/teozkose/credit-default-risk)**: Predicts next-month credit card default for 30,000 accounts, compares a WoE scorecard with gradient boosting, calibrates the scores and picks an approval cut-off that minimises expected loss.
 - **[SQL KPI Dashboard](https://github.com/teozkose/sql-kpi-dashboard)**: Loads retail transactions into SQLite, answers business questions in SQL (revenue, retention, cohorts, top products), and serves the KPIs in a Streamlit dashboard.
-- **[A/B Test Analysis](https://github.com/teozkose/ab-test-analysis)**: End-to-end experiment analysis: power and sample-size planning, randomization checks, two-proportion and t tests with confidence intervals, and a one-page decision memo.
+- **[A/B Test Analysis](https://github.com/teozkose/ab-test-analysis)**: Checkout A/B test readout: CUPED and regression adjustment, a peeking simulation with mSPRT and O'Brien-Fleming, Holm/BH segment cuts, non-inferiority guardrails and a decision memo.
 - **[Weekly Demand Forecasting](https://github.com/teozkose/demand-forecasting-weekly-sales)**: Weekly demand forecasts for top products: rolling-origin backtest, damped Holt, Theta and global boosting with 80% intervals, and the safety stock each implies.
 - **[Delivery-Time Prediction](https://github.com/teozkose/uber-eats-delivery-time)**: Delivery-time prediction with a time-ordered holdout, 80% prediction intervals and an ETA refund-cost model.
 
