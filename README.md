@@ -1,6 +1,7 @@
 ## Projects
 
 - **[Price Elasticity and Markdown Optimization](https://github.com/teozkose/retail-price-elasticity-markdown)**: Estimates price elasticity per product from retail transactions, then picks a markdown plan with linear programming under inventory and margin constraints, with scenario comparison.
+- **[Industry Momentum Backtest with Factor Attribution](https://github.com/teozkose/factor-momentum-backtest)**: Backtests an industry momentum strategy on 49 US industry portfolios since 1963 with no look-ahead, trading costs and turnover, then explains its returns with the Fama-French five factors plus momentum.
 - **[Customer Churn, Survival and Lifetime Value](https://github.com/teozkose/churn-survival-clv)**: Models when telecom customers leave with survival analysis, turns it into expected lifetime value per customer, and ranks who is worth a retention offer under a fixed budget.
 - **[Credit Card Default Risk Scorecard](https://github.com/teozkose/credit-default-risk)**: Predicts next-month credit card default for 30,000 accounts, compares a WoE scorecard with gradient boosting, calibrates the scores and picks an approval cut-off that minimises expected loss.
 - **[SQL KPI Dashboard](https://github.com/teozkose/sql-kpi-dashboard)**: Loads retail transactions into SQLite, answers business questions in SQL (revenue, retention, cohorts, top products), and serves the KPIs in a Streamlit dashboard.
