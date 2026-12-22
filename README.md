@@ -1,6 +1,7 @@
 ## Projects
 
 - **[Price Elasticity and Markdown Optimization](https://github.com/teozkose/retail-price-elasticity-markdown)**: Separates true price response from quantity-discount bias (list-price changes, 2SLS), pools per-product elasticities, backtests them on a later year, and stress-tests a MILP markdown plan over 200 bootstrap draws.
+- **[NYC Taxi Demand at Scale with DuckDB](https://github.com/teozkose/nyc-taxi-demand-duckdb)**: Cleans 33.9 million NYC yellow-taxi trips with DuckDB SQL, builds hourly demand per zone, and forecasts the next week for the 30 busiest zones with a rolling backtest and calibrated 80% intervals.
 - **[Industry Momentum Backtest with Factor Attribution](https://github.com/teozkose/factor-momentum-backtest)**: Backtests an industry momentum strategy on 49 US industry portfolios since 1963 with no look-ahead, trading costs and turnover, then explains its returns with the Fama-French five factors plus momentum.
 - **[Customer Churn, Survival and Lifetime Value](https://github.com/teozkose/churn-survival-clv)**: Models when telecom customers leave with survival analysis, turns it into expected lifetime value per customer, and ranks who is worth a retention offer under a fixed budget.
 - **[Credit Card Default Risk Scorecard](https://github.com/teozkose/credit-default-risk)**: Predicts next-month credit card default for 30,000 accounts, compares a WoE scorecard with gradient boosting, calibrates the scores and picks an approval cut-off that minimises expected loss.
